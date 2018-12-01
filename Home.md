@@ -12,4 +12,6 @@
 ![England](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/epl.JPG)
 ![France](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/ligue1.JPG)
 ![Portugal](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/porturgal.JPG)
+![France](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/Incorrect-Login-alert.JPG)
+![Portugal](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/validFiledAlert.JPG)
 
