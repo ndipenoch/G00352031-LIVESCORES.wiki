@@ -1,5 +1,5 @@
 ![Homepage](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/homepage.JPG)
-![Contact US](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/contactUS.JPG)
+(https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/contactUS.JPG)
 ![Login](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/login.JPG)
 ![Edit](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/edit.JPG)
 ![Inbox](https://github.com/ndipenoch/G00352031-LIVESCORES/blob/master/Githup%20Wiki/inbox.JPG)
